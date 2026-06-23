@@ -1,0 +1,700 @@
+{
+  "skill_metadata": {
+    "name": "Universal Website Content, Asset Management & SEO Automation",
+    "version": "1.0.0",
+    "author": "Claude",
+    "last_updated": "2025",
+    "status": "production",
+    "compatibility": ["Python 3.8+", "Web-based", "Desktop"]
+  },
+
+  "industry_presets": {
+    "medical_cosmetic_surgery": {
+      "site_type": "professional_services",
+      "domain": "healthcare",
+      "description": "Cosmetic surgery and aesthetic medicine clinics",
+      "compliance_requirements": ["HIPAA", "GDPR", "Medical Privacy Laws"],
+      "content_sections": [
+        "homepage",
+        "about_doctor",
+        "qualifications_credentials",
+        "services_treatments",
+        "before_after_gallery",
+        "patient_testimonials",
+        "blog_education",
+        "faq",
+        "appointment_booking",
+        "contact",
+        "privacy_policy"
+      ],
+      "service_categories": [
+        "body_contouring",
+        "face_procedures",
+        "breast_surgery",
+        "hair_restoration",
+        "non_surgical_treatments",
+        "reconstructive_surgery",
+        "skin_procedures"
+      ],
+      "image_categories": {
+        "doctor_headshots": {
+          "quantity": 3,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["520x810", "300x300", "200x200"],
+          "quality": "professional"
+        },
+        "before_after": {
+          "quantity": 50,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["800x600", "600x400"],
+          "quality": "clinical"
+        },
+        "facility_images": {
+          "quantity": 20,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["1200x800"],
+          "quality": "professional"
+        },
+        "procedure_images": {
+          "quantity": 30,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["800x600"],
+          "quality": "educational"
+        },
+        "testimonial_videos": {
+          "quantity": 8,
+          "formats": ["mp4", "webm"],
+          "quality": "hd"
+        }
+      },
+      "seo_optimization": {
+        "target_keywords": ["cosmetic surgery", "aesthetic procedure", "surgical enhancement"],
+        "local_seo": true,
+        "geo_targeting": ["Dubai", "UAE"],
+        "featured_snippet_optimization": true,
+        "aeo_ready": true
+      },
+      "schema_types": [
+        "LocalBusiness",
+        "MedicalBusiness",
+        "Person",
+        "Organization",
+        "VideoObject",
+        "BreadcrumbList",
+        "FAQ",
+        "AggregateRating",
+        "Review"
+      ],
+      "content_guidelines": {
+        "min_service_page_words": 1500,
+        "min_blog_post_words": 1200,
+        "internal_links_per_page": "4-6",
+        "keyword_density": "0.5-1.5%",
+        "readability_score": ">70",
+        "must_include": [
+          "qualifications",
+          "safety_information",
+          "recovery_timeline",
+          "realistic_expectations",
+          "contact_cta"
+        ]
+      }
+    },
+
+    "ecommerce_retail": {
+      "site_type": "ecommerce",
+      "domain": "retail",
+      "description": "E-commerce and online retail stores",
+      "compliance_requirements": ["GDPR", "CCPA", "PCI-DSS"],
+      "content_sections": [
+        "homepage",
+        "product_pages",
+        "category_pages",
+        "blog",
+        "buying_guides",
+        "comparisons",
+        "reviews_ratings",
+        "checkout",
+        "customer_service",
+        "faq",
+        "policies"
+      ],
+      "product_categories": 25,
+      "image_categories": {
+        "product_main": {
+          "quantity": 1,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["800x800", "1000x1000"],
+          "quality": "commercial"
+        },
+        "product_gallery": {
+          "quantity": 5,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["600x600"],
+          "quality": "professional"
+        },
+        "product_lifestyle": {
+          "quantity": 3,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["800x600", "1200x800"],
+          "quality": "lifestyle"
+        },
+        "category_headers": {
+          "quantity": 25,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["1400x500"],
+          "quality": "professional"
+        }
+      },
+      "seo_optimization": {
+        "target_keywords": ["buy", "price", "comparison", "best"],
+        "featured_snippet_optimization": true,
+        "product_schema": true,
+        "pricing_schema": true
+      },
+      "schema_types": [
+        "Product",
+        "Offer",
+        "AggregateOffer",
+        "Review",
+        "AggregateRating",
+        "BreadcrumbList",
+        "FAQPage",
+        "VideoObject"
+      ]
+    },
+
+    "saas_software": {
+      "site_type": "saas",
+      "domain": "technology",
+      "description": "Software as a Service platforms and tools",
+      "compliance_requirements": ["GDPR", "SOC 2"],
+      "content_sections": [
+        "homepage",
+        "features",
+        "pricing",
+        "use_cases",
+        "documentation",
+        "blog",
+        "case_studies",
+        "integrations",
+        "security",
+        "about",
+        "contact"
+      ],
+      "image_categories": {
+        "product_screenshots": {
+          "quantity": 20,
+          "formats": ["png", "webp"],
+          "dimensions": ["1200x800", "1600x1000"]
+        },
+        "user_avatars": {
+          "quantity": 50,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["200x200", "100x100"]
+        },
+        "logos": {
+          "quantity": 30,
+          "formats": ["svg", "png"],
+          "dimensions": ["variable"]
+        }
+      },
+      "seo_optimization": {
+        "target_keywords": ["solution", "platform", "software", "tool"],
+        "intent": "commercial_navigation",
+        "featured_snippet_optimization": true
+      },
+      "schema_types": [
+        "SoftwareApplication",
+        "Organization",
+        "FAQPage",
+        "BreadcrumbList"
+      ]
+    },
+
+    "real_estate": {
+      "site_type": "marketplace",
+      "domain": "real_estate",
+      "description": "Real estate and property listing sites",
+      "compliance_requirements": ["GDPR", "Fair Housing Laws"],
+      "content_sections": [
+        "homepage",
+        "property_listings",
+        "neighborhood_guides",
+        "market_analysis",
+        "buyer_guides",
+        "blog",
+        "agent_profiles",
+        "search",
+        "contact"
+      ],
+      "image_categories": {
+        "property_photos": {
+          "quantity": 20,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["1200x800", "800x600"],
+          "quality": "real_estate"
+        },
+        "virtual_tours": {
+          "quantity": 3,
+          "formats": ["mp4", "webm"],
+          "quality": "4k"
+        },
+        "neighborhood_photos": {
+          "quantity": 10,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["1200x800"]
+        }
+      },
+      "seo_optimization": {
+        "local_seo": true,
+        "geo_targeting": true,
+        "map_integration": true
+      },
+      "schema_types": [
+        "RealEstateAgent",
+        "House",
+        "ApartmentComplex",
+        "LocalBusiness"
+      ]
+    },
+
+    "law_firm": {
+      "site_type": "professional_services",
+      "domain": "legal",
+      "description": "Law firms and legal services",
+      "compliance_requirements": ["GDPR", "Legal Ethics Rules"],
+      "content_sections": [
+        "homepage",
+        "about",
+        "attorney_profiles",
+        "practice_areas",
+        "case_results",
+        "blog_articles",
+        "resources",
+        "faq",
+        "contact",
+        "appointment_scheduling"
+      ],
+      "image_categories": {
+        "attorney_photos": {
+          "quantity": 10,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["500x600", "300x400"]
+        },
+        "office_photos": {
+          "quantity": 10,
+          "formats": ["jpg", "webp"],
+          "dimensions": ["1200x800"]
+        }
+      },
+      "seo_optimization": {
+        "local_seo": true,
+        "practice_area_optimization": true
+      },
+      "schema_types": [
+        "Attorney",
+        "LegalService",
+        "LocalBusiness",
+        "Organization"
+      ]
+    }
+  },
+
+  "page_templates": {
+    "service_page": {
+      "sections": [
+        "hero_section",
+        "overview",
+        "benefits",
+        "procedure_steps",
+        "recovery_timeline",
+        "expected_results",
+        "risks_complications",
+        "before_after_gallery",
+        "patient_testimonials",
+        "faq",
+        "call_to_action",
+        "related_services"
+      ],
+      "min_word_count": 1500,
+      "images_required": 8,
+      "seo_elements": [
+        "unique_title_tag",
+        "meta_description",
+        "h1_with_keyword",
+        "schema_markup",
+        "internal_links"
+      ]
+    },
+
+    "blog_post": {
+      "sections": [
+        "introduction",
+        "main_content",
+        "subsections",
+        "examples_case_studies",
+        "faq_section",
+        "conclusion",
+        "call_to_action",
+        "related_posts"
+      ],
+      "min_word_count": 1200,
+      "images_required": 4,
+      "seo_elements": [
+        "target_keyword",
+        "meta_description",
+        "internal_links",
+        "schema_markup"
+      ]
+    },
+
+    "product_page": {
+      "sections": [
+        "product_header",
+        "price_section",
+        "description",
+        "specifications",
+        "features",
+        "images_gallery",
+        "reviews_ratings",
+        "add_to_cart",
+        "related_products",
+        "shipping_returns"
+      ],
+      "images_required": 6,
+      "schema_required": "Product"
+    }
+  },
+
+  "seo_settings": {
+    "base_config": {
+      "enable_https": true,
+      "mobile_responsive": true,
+      "enable_compression": true,
+      "cache_enabled": true,
+      "cdn_enabled": true,
+      "lazy_load_images": true
+    },
+
+    "xml_sitemaps": {
+      "generate_sitemap": true,
+      "update_frequency": "weekly",
+      "sitemap_max_urls": 50000,
+      "include_images": true,
+      "include_videos": true,
+      "include_news": false
+    },
+
+    "meta_tags": {
+      "charset": "UTF-8",
+      "viewport": "width=device-width, initial-scale=1",
+      "og_tags": true,
+      "twitter_tags": true,
+      "canonical_tags": true,
+      "robots_meta": "index, follow"
+    },
+
+    "structured_data": {
+      "use_json_ld": true,
+      "validate_schema": true,
+      "schema_types": [
+        "Organization",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "FAQPage",
+        "AggregateRating"
+      ]
+    },
+
+    "performance": {
+      "target_page_speed": "under_2_seconds",
+      "image_optimization": "aggressive",
+      "css_minification": true,
+      "js_minification": true,
+      "lazy_loading": true
+    }
+  },
+
+  "keyword_strategies": {
+    "cosmetic_surgery_sample": {
+      "primary_keywords": [
+        "VASER liposuction Dubai",
+        "rhinoplasty surgery Dubai",
+        "breast augmentation Dubai"
+      ],
+      "secondary_keywords": [
+        "cosmetic surgery",
+        "aesthetic procedures",
+        "body contouring"
+      ],
+      "long_tail_keywords": [
+        "best VASER liposuction surgeon in Dubai",
+        "affordable rhinoplasty surgery Dubai",
+        "natural looking breast augmentation"
+      ],
+      "question_keywords": [
+        "What is VASER liposuction?",
+        "How long does recovery take?",
+        "Is cosmetic surgery safe?"
+      ]
+    },
+
+    "ecommerce_sample": {
+      "primary_keywords": [
+        "buy [product] online",
+        "[product] price [city]",
+        "best [product] 2025"
+      ],
+      "comparison_keywords": [
+        "[product] vs [competitor]",
+        "top [product] brands",
+        "[product] comparison"
+      ],
+      "transactional_keywords": [
+        "buy [product] cheap",
+        "[product] on sale",
+        "free shipping [product]"
+      ]
+    }
+  },
+
+  "content_calendar": {
+    "medical_practice_monthly": {
+      "week_1": [
+        "Blog: Procedure overview article",
+        "Service page: New treatment",
+        "FAQ update"
+      ],
+      "week_2": [
+        "Before/After case study",
+        "Patient testimonial video",
+        "Newsletter: Expert tips"
+      ],
+      "week_3": [
+        "Blog: Patient education",
+        "Social media content (4 posts)",
+        "Email: Recovery tips"
+      ],
+      "week_4": [
+        "Blog: Trending topic",
+        "Video: Surgeon interview",
+        "Monthly report: Analytics"
+      ]
+    }
+  },
+
+  "reporting_config": {
+    "audit_report": {
+      "sections": [
+        "executive_summary",
+        "site_structure_analysis",
+        "seo_score_breakdown",
+        "content_analysis",
+        "technical_seo",
+        "image_analysis",
+        "schema_implementation",
+        "recommendations",
+        "priority_actions"
+      ],
+      "export_formats": ["pdf", "docx", "html", "json"],
+      "send_email": true,
+      "include_screenshots": true
+    },
+
+    "content_gap_report": {
+      "analyze": [
+        "missing_service_pages",
+        "unaddressed_faq",
+        "outdated_content",
+        "competing_topics",
+        "keyword_gaps"
+      ],
+      "competitor_analysis": true,
+      "content_suggestions": true
+    },
+
+    "asset_inventory_report": {
+      "categories_to_track": [
+        "doctor_photos",
+        "procedure_images",
+        "before_afters",
+        "testimonials",
+        "logos",
+        "design_elements"
+      ],
+      "quality_assessment": true,
+      "optimization_suggestions": true
+    }
+  },
+
+  "automation_workflows": {
+    "daily_tasks": {
+      "monitor_ranking_changes": {
+        "enabled": true,
+        "frequency": "daily",
+        "keywords": ["primary_keywords"],
+        "notify_if_change": 5
+      },
+      "check_broken_links": {
+        "enabled": true,
+        "frequency": "daily",
+        "exclude_external": false
+      },
+      "monitor_page_speed": {
+        "enabled": true,
+        "frequency": "daily",
+        "alert_if_slower_than": 3000
+      }
+    },
+
+    "weekly_tasks": {
+      "generate_seo_report": {
+        "enabled": true,
+        "day": "Monday",
+        "time": "09:00"
+      },
+      "update_xml_sitemap": {
+        "enabled": true,
+        "day": "Monday",
+        "time": "02:00"
+      },
+      "analyze_backlinks": {
+        "enabled": true,
+        "day": "Friday"
+      }
+    },
+
+    "monthly_tasks": {
+      "complete_site_audit": {
+        "enabled": true,
+        "day": 1,
+        "time": "02:00"
+      },
+      "competitor_analysis": {
+        "enabled": true,
+        "day": 15,
+        "competitors": 3
+      },
+      "content_gap_analysis": {
+        "enabled": true,
+        "day": 20
+      }
+    }
+  },
+
+  "integration_settings": {
+    "cms_integrations": {
+      "wordpress": {
+        "enabled": true,
+        "api_endpoint": "/wp-json/",
+        "auth_type": "bearer_token"
+      },
+      "shopify": {
+        "enabled": true,
+        "api_version": "2024-01"
+      },
+      "contentful": {
+        "enabled": false
+      }
+    },
+
+    "analytics": {
+      "google_analytics": {
+        "enabled": true,
+        "track_event_goal": true,
+        "ecommerce_tracking": true
+      },
+      "google_search_console": {
+        "enabled": true,
+        "submit_sitemaps": true
+      }
+    },
+
+    "seo_tools": {
+      "semrush": {
+        "enabled": false,
+        "check_rankings": true
+      },
+      "ahrefs": {
+        "enabled": false,
+        "backlink_analysis": true
+      }
+    }
+  },
+
+  "quality_assurance": {
+    "validation_checks": [
+      "html_validation",
+      "broken_link_check",
+      "image_alt_text",
+      "schema_validation",
+      "mobile_responsiveness",
+      "page_speed",
+      "accessibility_wcag2a",
+      "duplicate_content_check"
+    ],
+
+    "content_standards": {
+      "minimum_word_count": 300,
+      "maximum_keyword_density": 2.5,
+      "readability_score_minimum": 70,
+      "originality_threshold": 90,
+      "grammar_check": true
+    },
+
+    "publishing_checklist": [
+      "Spelling and grammar verified",
+      "All links tested",
+      "Images optimized",
+      "Alt text complete",
+      "Meta tags filled",
+      "Schema markup validated",
+      "Mobile preview checked",
+      "Internal links added",
+      "CTA present",
+      "Content matches brand voice"
+    ]
+  },
+
+  "performance_benchmarks": {
+    "seo_targets": {
+      "avg_page_speed": "< 2.0 seconds",
+      "core_web_vitals": {
+        "lcp": "< 2.5 seconds",
+        "fid": "< 100 ms",
+        "cls": "< 0.1"
+      },
+      "seo_score": "> 80",
+      "mobile_score": "> 85"
+    },
+
+    "content_targets": {
+      "avg_word_count": 1200,
+      "avg_reading_time": "5-7 minutes",
+      "images_per_page": 4,
+      "internal_links_per_page": 5
+    },
+
+    "conversion_targets": {
+      "blog_bounce_rate": "< 50%",
+      "service_page_ctr": "> 3%",
+      "form_completion_rate": "> 25%"
+    }
+  },
+
+  "error_handling": {
+    "retry_logic": {
+      "max_retries": 3,
+      "backoff_factor": 1.5,
+      "timeout_seconds": 30
+    },
+
+    "logging": {
+      "log_level": "INFO",
+      "store_logs": true,
+      "log_retention_days": 90,
+      "alert_on_errors": true
+    }
+  }
+}
